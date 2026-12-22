@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Training checkpoints and large model weights
+results/**/checkpoint-*/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Streamlit / OS / IDE
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
